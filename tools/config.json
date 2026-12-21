@@ -1,0 +1,33 @@
+{
+ "n": 3280,
+ "name": "Papermaking Project Planner",
+ "function": "plans how much cotton pulp a papermaking project needs, with waste allowance and cost",
+ "palette": "#fda4af",
+ "layout": "rail",
+ "port": 32800,
+ "defaults": [
+  12.0,
+  7.7,
+  9.0,
+  13.0
+ ],
+ "result": [
+  5.0,
+  65.0,
+  92.4,
+  11.0
+ ],
+ "inputs": [
+  "Pieces to make",
+  "Material per piece (yield units)",
+  "Waste allowance (%)",
+  "Price per unit of cotton pulp"
+ ],
+ "outputs": [
+  "kg to buy",
+  "Material cost",
+  "Gross material (yield units)",
+  "Bench hours"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M32 12 H82 L98 30 V106 H32Z M82 12 V30 H98\" fill=\"#fda4af\" opacity=\".9\"/></svg>"
+}
